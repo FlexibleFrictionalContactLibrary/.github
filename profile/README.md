@@ -25,7 +25,7 @@ is also an fclib file, and ffclib reads plain fclib files.
 | | |
 |---|---|
 | [**ffclib**](https://github.com/FlexibleFrictionalContactLibrary/ffclib) | The C++17 library: reading and writing problems (fclib's HDF5 layout plus `/fclib_global/C`), error measures of a candidate solution (balance, bilateral rows, Coulomb's and the convexified contact law), and solvers: Schur-complement Gauss–Seidel (bilateral rows eliminated exactly, Nesterov acceleration, parallel sweeps with OpenMP, a CUDA version), projected Gauss–Seidel/SOR, and the conic solvers Clarabel, SCS, QOCO and ConicXX for the convexified law. Apache-2.0. |
-| [**ffclib-library**](https://github.com/FlexibleFrictionalContactLibrary/ffclib-library) | The problems: 14 families of 50 time steps each, from about 100 to 670,000 velocities and up to 216,000 contacts, with the producer's solution and warm start. Files in Git LFS, one folder per family with a manifest of sizes and solver statistics. |
+| [**ffclib-library**](https://github.com/FlexibleFrictionalContactLibrary/ffclib-library) | The problems: 14 families of 50 time steps each, from about 100 to 670,000 velocities and up to 216,000 contacts, with the producer's solution and warm start. Files in Git LFS, one folder per family with a manifest of sizes and solver statistics. Apache-2.0. |
 
 <p align="center">
   <img height="150px" src="https://raw.githubusercontent.com/FlexibleFrictionalContactLibrary/ffclib-library/main/Global/CardilloCxx/domino/domino_hardest.png" alt="domino" title="domino">
